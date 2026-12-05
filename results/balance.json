@@ -1,0 +1,42 @@
+{
+ "length_km": {
+  "mean_dissolved": 80.81,
+  "mean_retained": 68.8125,
+  "diff": 11.997500000000002,
+  "p": 0.1864,
+  "n_dissolved": 30,
+  "n_retained": 104
+ },
+ "links": {
+  "mean_dissolved": 13.833333333333334,
+  "mean_retained": 11.798076923076923,
+  "diff": 2.0352564102564106,
+  "p": 0.1956,
+  "n_dissolved": 30,
+  "n_retained": 104
+ },
+ "log_light": {
+  "mean_dissolved": 0.41559177182925516,
+  "mean_retained": 0.3599001941151698,
+  "diff": 0.05569157771408534,
+  "p": 0.7492,
+  "n_dissolved": 30,
+  "n_retained": 104
+ },
+ "lit_share": {
+  "mean_dissolved": 0.5586979800241128,
+  "mean_retained": 0.5354877065855779,
+  "diff": 0.02321027343853488,
+  "p": 0.7968,
+  "n_dissolved": 30,
+  "n_retained": 104
+ },
+ "no2": {
+  "mean_dissolved": 1.876636717238075,
+  "mean_retained": 2.225423661777941,
+  "diff": -0.34878694453986614,
+  "p": 0.4226,
+  "n_dissolved": 19,
+  "n_retained": 57
+ }
+}

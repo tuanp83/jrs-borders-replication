@@ -1,0 +1,26 @@
+{
+ "estimator": "hqml",
+ "n_plans": 2000,
+ "n_logdelta_defined": 2000,
+ "actual_log_delta": 0.05705362255938693,
+ "actual_delta": 1.0587125797516088,
+ "actual_did_rho": -0.04148688896316066,
+ "null_logdelta_median": -0.16822578648708547,
+ "null_logdelta_sd": 0.17844168532287208,
+ "null_did_sd": 0.11187723333971314,
+ "p_logdelta": 0.171,
+ "p_did": 0.157,
+ "share_null_logdelta_ge_actual": 0.1475,
+ "logdelta_ci95": [
+  -0.25684348514163974,
+  0.44693420007292706
+ ],
+ "delta_ci95": [
+  0.7734892668549433,
+  1.5635114169644166
+ ],
+ "delta_lower95_onesided": 0.8337934129692007,
+ "max_increase_two_sided": 0.2928427618214584,
+ "max_increase_one_sided": 0.19933785089393452,
+ "p_one_sided_delta_lt_1": 0.8525
+}

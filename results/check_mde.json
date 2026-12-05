@@ -1,0 +1,33 @@
+{
+ "check": "mde",
+ "c": 0.5,
+ "lit": 0.0,
+ "tag": "",
+ "sd_log": 0.24214978935659218,
+ "mde_log": 0.678019410198458,
+ "mde_delta": 0.5076213871326417,
+ "mde_increase": 0.9699721590703971,
+ "by_post_quarters": {
+  "3": {
+   "mde_delta": 0.5076213871326417,
+   "mde_increase": 0.9699721590703971
+  },
+  "4": {
+   "mde_delta": 0.5748762203990494,
+   "mde_increase": 0.7395048960380579
+  },
+  "6": {
+   "mde_delta": 0.6512790197658461,
+   "mde_increase": 0.5354402178647322
+  },
+  "8": {
+   "mde_delta": 0.6959923436432893,
+   "mde_increase": 0.43679741470334466
+  },
+  "12": {
+   "mde_delta": 0.7489309809953423,
+   "mde_increase": 0.3352365242935771
+  }
+ },
+ "note": "approximation: the whole variance of log delta scaled by (3 - 1)/(T_post - 1), i.e. as if all of it came from the post-period estimates"
+}

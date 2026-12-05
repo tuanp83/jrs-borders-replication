@@ -1,0 +1,17 @@
+{
+ "actual_links": 415,
+ "actual_lit_weight": 577.8255934901536,
+ "total_cross_links": 1642,
+ "total_cross_lit_weight": 3932.081833511591,
+ "plans_links_mean": 368.817,
+ "plans_links_p05": 324.95,
+ "plans_links_p95": 417.0,
+ "actual_links_percentile": 0.945,
+ "plans_lit_mean": 885.6147535415906,
+ "actual_lit_percentile": 0.5275,
+ "plans_links_max": 468.0,
+ "plans_lit_max": 2505.4742092750967,
+ "delta_L": 0.9072158418962751,
+ "gain_bound_links": 42.44351105307114,
+ "gain_bound_share_of_cross": 0.025848666901992168
+}

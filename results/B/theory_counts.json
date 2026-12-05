@@ -1,0 +1,44 @@
+{
+ "cells": 6110,
+ "isolated_cells": 85,
+ "pure_interior_by_group": {
+  "0": 274,
+  "1": 92,
+  "2": 59,
+  "3": 111,
+  "4": 396
+ },
+ "cells_by_group": {
+  "0": 1222,
+  "1": 1222,
+  "2": 1222,
+  "3": 1222,
+  "4": 1222
+ },
+ "links_total": {
+  "R": 471,
+  "D": 183
+ },
+ "links_condition_iii": {
+  "R": 447,
+  "D": 167
+ },
+ "segments_in_sample": {
+  "D": 18,
+  "R": 64
+ },
+ "effective_segments": {
+  "D": 9.500425531914894,
+  "R": 35.040435950086874
+ },
+ "links_per_segment_min_max": {
+  "D": [
+   1,
+   32
+  ],
+  "R": [
+   1,
+   28
+  ]
+ }
+}

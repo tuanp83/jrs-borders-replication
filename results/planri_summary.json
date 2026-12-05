@@ -1,0 +1,63 @@
+{
+ "estimator": "qml",
+ "n_plans": 2000,
+ "n_logdelta_defined": 2000,
+ "actual_log_delta": 0.2794787538863054,
+ "actual_delta": 1.3224403157791544,
+ "actual_did_rho": -0.17405642601819205,
+ "null_logdelta_median": -0.02528763925281723,
+ "null_logdelta_sd": 0.2014084339392193,
+ "null_did_sd": 0.1105044526711594,
+ "p_logdelta": 0.131,
+ "p_did": 0.0655,
+ "share_null_logdelta_ge_actual": 0.064,
+ "logdelta_ci95": [
+  -0.09737488375340475,
+  0.7018808508831116
+ ],
+ "delta_ci95": [
+  0.9072158418962751,
+  2.0175438401887256
+ ],
+ "delta_lower95_onesided": 0.9751654371233249,
+ "max_increase_two_sided": 0.10227352060980999,
+ "max_increase_one_sided": 0.025467025318222314,
+ "p_one_sided_delta_lt_1": 0.936,
+ "balance_plans": {
+  "length_km": {
+   "actual_diff": 11.997500000000002,
+   "plans_mean": 0.9400907901339017,
+   "plans_sd": 6.4174756991952995,
+   "p_two_sided": 0.0875,
+   "percentile": 0.941
+  },
+  "links": {
+   "actual_diff": 2.0352564102564106,
+   "plans_mean": 0.026192140724482428,
+   "plans_sd": 1.08822183091621,
+   "p_two_sided": 0.06,
+   "percentile": 0.9585
+  },
+  "log_light": {
+   "actual_diff": 0.05569157771408534,
+   "plans_mean": 0.027974656298246907,
+   "plans_sd": 0.09260919535262298,
+   "p_two_sided": 0.7435,
+   "percentile": 0.629
+  },
+  "lit_share": {
+   "actual_diff": 0.02321027343853488,
+   "plans_mean": 0.02756779291049599,
+   "plans_sd": 0.049786160640065795,
+   "p_two_sided": 0.9245,
+   "percentile": 0.4605
+  },
+  "no2": {
+   "actual_diff": -0.34878694453986614,
+   "plans_mean": -0.19677289527765993,
+   "plans_sd": 0.20556492482690508,
+   "p_two_sided": 0.4635,
+   "percentile": 0.233
+  }
+ }
+}
